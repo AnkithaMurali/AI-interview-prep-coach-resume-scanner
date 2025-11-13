@@ -1,17 +1,24 @@
-# Ignore Python virtual environments
+# Virtual environments
 interview_env/
 venv/
 .env/
 
-# Ignore Python cache files
+# Python cache and compiled files
 __pycache__/
 *.pyc
+*.pyo
+*.pyd
 
-# Ignore IDE settings
+# IDE and editor settings
 .vscode/
 .idea/
 
-# Ignore big files
-*.pkl
+# Logs and temporary files
+*.log
+*.tmp
+
+# Large model or binary files
 *.pt
 *.pth
+*.pkl
+*.dylib
