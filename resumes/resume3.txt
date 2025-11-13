@@ -1,0 +1,24 @@
+Name: Kavya Patel
+Email: kavya.patel@example.com
+Phone: +91-9988776655
+
+Education:
+- B.E. in Information Technology, PES University (2017 – 2021), CGPA: 8.2
+
+Technical Skills:
+- CI/CD: Jenkins, GitHub Actions
+- Cloud Platforms: AWS, Azure
+- Containerization: Docker, Kubernetes
+- Infrastructure as Code: Terraform, Ansible
+- Scripting: Python, Bash
+
+Experience:
+- DevOps Engineer, Wipro (2021 – Present)
+    • Designed CI/CD pipelines for microservices deployment
+    • Managed Kubernetes clusters with 50+ microservices
+    • Automated infrastructure provisioning using Terraform
+
+Projects:
+1. Monitoring Dashboard with Prometheus & Grafana
+2. Cost Optimization on AWS using Spot Instances
+

@@ -1,0 +1,2 @@
+Experienced Python developer with knowledge in data structures, machine learning, and SQL.
+Worked on NLP projects and image processing using OpenCV.

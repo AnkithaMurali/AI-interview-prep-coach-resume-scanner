@@ -1,0 +1,9 @@
+Explain the difference between SQL and NoSQL databases.
+What is polymorphism in OOP? Provide an example in Python.
+Describe how you would design a REST API.
+How does a neural network learn weights during training?
+Explain the difference between supervised and unsupervised learning.
+Explain your experience with full-stack development using JavaScript, React, Node.js, and databases like MySQL or MongoDB.
+Describe a machine learning project you implemented using Python and frameworks like TensorFlow or PyTorch.
+How have you deployed applications using Docker and Kubernetes in cloud environments like AWS or Azure?
+Have you worked on backend development projects involving REST APIs, PostgreSQL, or Python scripting? Explain one.

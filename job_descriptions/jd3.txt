@@ -1,0 +1,15 @@
+Position: DevOps Engineer
+Location: Hyderabad, India
+
+Responsibilities:
+- Design, implement, and maintain CI/CD pipelines.
+- Manage cloud infrastructure on AWS/Azure.
+- Deploy and monitor microservices using Docker and Kubernetes.
+- Automate infrastructure provisioning using Terraform or Ansible.
+
+Requirements:
+- B.E/B.Tech in IT or related field.
+- Hands-on experience with Jenkins, GitHub Actions, Docker, and Kubernetes.
+- Knowledge of cloud platforms (AWS, Azure) and infrastructure automation.
+- Strong scripting skills in Python or Bash.
+

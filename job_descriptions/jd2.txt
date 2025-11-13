@@ -1,0 +1,14 @@
+Position: Data Scientist
+Location: Mumbai, India
+
+Responsibilities:
+- Build machine learning models for prediction and classification tasks.
+- Analyze large datasets and provide actionable insights.
+- Collaborate with product and engineering teams to deploy models.
+- Optimize and automate data pipelines.
+
+Requirements:
+- M.Tech/B.Tech in Computer Science, AI, or related field.
+- Strong knowledge of Python, Pandas, NumPy, scikit-learn, TensorFlow or PyTorch.
+- Experience with SQL/PostgreSQL and data visualization.
+- Knowledge of ML concepts, model evaluation, and statistical analysis.

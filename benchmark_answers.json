@@ -1,0 +1,40 @@
+{
+  "questions": [
+    {
+      "question": "Explain the difference between SQL and NoSQL databases.",
+      "benchmark_answer": "SQL databases are relational and structured, NoSQL databases are non-relational and schema-less."
+    },
+    {
+      "question": "What is polymorphism in OOP? Provide an example in Python.",
+      "benchmark_answer": "Polymorphism allows objects to be treated as instances of their parent class. Example: overriding a method in a subclass."
+    },
+    {
+      "question": "Describe how you would design a REST API.",
+      "benchmark_answer": "A REST API should use HTTP methods, have resource-based endpoints, return JSON, and be stateless."
+    },
+    {
+      "question": "How does a neural network learn weights during training?",
+      "benchmark_answer": "A neural network uses backpropagation and gradient descent to adjust weights based on loss."
+    },
+    {
+      "question": "Explain the difference between supervised and unsupervised learning.",
+      "benchmark_answer": "Supervised learning uses labeled data, unsupervised learning finds patterns in unlabeled data."
+    },
+    {
+      "question": "Explain your experience with full-stack development using JavaScript, React, Node.js, and databases like MySQL or MongoDB.",
+      "benchmark_answer": "I have built full-stack apps using React for frontend, Node.js for backend, and MySQL/MongoDB for data storage."
+    },
+    {
+      "question": "Describe a machine learning project you implemented using Python and frameworks like TensorFlow or PyTorch.",
+      "benchmark_answer": "I implemented a CNN using TensorFlow to classify images from the CIFAR-10 dataset."
+    },
+    {
+      "question": "How have you deployed applications using Docker and Kubernetes in cloud environments like AWS or Azure?",
+      "benchmark_answer": "I containerized apps with Docker, deployed them on Kubernetes clusters on AWS EKS, and used Azure AKS for staging."
+    },
+    {
+      "question": "Have you worked on backend development projects involving REST APIs, PostgreSQL, or Python scripting? Explain one.",
+      "benchmark_answer": "I developed a REST API in Python using Flask, connected it to PostgreSQL, and implemented CRUD operations."
+    }
+  ]
+}

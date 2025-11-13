@@ -1,0 +1,23 @@
+Name: Riya Sharma
+Email: riya.sharma@example.com
+Phone: +91-9876543210
+
+Education:
+- B.Tech in Computer Science, VIT University (2021 – 2025), CGPA: 8.6
+
+Technical Skills:
+- Programming: Python, Java, C++
+- Web Development: HTML, CSS, JavaScript, React
+- Databases: MySQL, MongoDB
+- Tools: Git, Docker
+
+Projects:
+1. E-commerce Website (React + Node.js + MongoDB)
+2. Movie Recommendation System using Collaborative Filtering
+3. Chatbot using Python and NLTK
+
+Internship:
+- Web Development Intern at Infosys (2 months)
+
+Achievements:
+- Winner, HackathonX 2023

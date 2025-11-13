@@ -1,0 +1,23 @@
+Name: Rohit Verma
+Email: rohit.verma@example.com
+Phone: +91-9345678123
+
+Education:
+- B.Tech in Information Security, Amity University (2018 – 2022), CGPA: 8.8
+
+Technical Skills:
+- Network Security, Penetration Testing
+- Tools: Wireshark, Metasploit, Burp Suite, Nmap
+- Cloud Security (AWS IAM, Security Groups)
+- Programming: Python, Shell Scripting
+
+Experience:
+- Security Analyst, Deloitte (2022 – Present)
+    • Conducted vulnerability assessments for enterprise clients
+    • Automated log monitoring with Python scripts
+    • Assisted in SOC operations, reducing false positives by 20%
+
+Certifications:
+- Certified Ethical Hacker (CEH v11)
+- CompTIA Security+
+

@@ -1,0 +1,14 @@
+Position: Software Engineer
+Location: Bangalore, India
+
+Responsibilities:
+- Develop and maintain web applications using Python, JavaScript, and React.
+- Work with databases such as MySQL and MongoDB.
+- Collaborate with cross-functional teams to deliver high-quality software.
+- Participate in code reviews and maintain coding standards.
+
+Requirements:
+- B.Tech in Computer Science or related field.
+- Strong programming skills in Python and Java.
+- Knowledge of web development frameworks (React, Node.js).
+- Understanding of databases and basic algorithms.

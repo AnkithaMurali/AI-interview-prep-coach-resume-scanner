@@ -1,0 +1,14 @@
+{
+    "technical_questions": [
+        "Explain your experience with full-stack development using JavaScript, React, Node.js, and databases like MySQL or MongoDB.",
+        "Have you worked on backend development projects involving REST APIs, PostgreSQL, or Python scripting? Explain one.",
+        "Describe a machine learning project you implemented using Python and frameworks like TensorFlow or PyTorch.",
+        "Describe how you would design a REST API."
+    ],
+    "behavioral_questions": [
+        "Give an example of a project where you took initiative.",
+        "Tell me about a time you faced a challenge at work and how you overcame it.",
+        "Tell me about a mistake you made and what you learned from it.",
+        "How do you prioritize tasks when handling multiple deadlines?"
+    ]
+}

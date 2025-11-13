@@ -1,0 +1,23 @@
+Name: Arjun Menon
+Email: arjun.menon@example.com
+Phone: +91-9123456789
+
+Education:
+- M.Tech in Artificial Intelligence, IIT Bombay (2020 – 2022), CGPA: 9.1
+- B.Tech in Electronics & Communication, NIT Calicut (2016 – 2020)
+
+Technical Skills:
+- Machine Learning: scikit-learn, TensorFlow, PyTorch
+- Data Analysis: NumPy, Pandas, Matplotlib, Seaborn
+- Databases: PostgreSQL, Neo4j
+- Cloud: AWS (EC2, S3, Lambda)
+
+Projects:
+1. Fraud Detection System using Gradient Boosting
+2. Image Classification on Tiny ImageNet with Vision Transformers
+3. Customer Churn Prediction Dashboard
+
+Experience:
+- Data Scientist, TCS (July 2022 – Present)
+    • Built churn prediction models that improved retention by 12%
+    • Automated data cleaning pipelines (reduced processing time by 40%)

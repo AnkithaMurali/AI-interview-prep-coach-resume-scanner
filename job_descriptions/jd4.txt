@@ -1,0 +1,14 @@
+Position: Associate Product Manager
+Location: Gurgaon, India
+
+Responsibilities:
+- Drive product development from ideation to launch.
+- Conduct market research and user interviews to identify product opportunities.
+- Collaborate with engineering, design, and marketing teams.
+- Define product roadmaps and prioritize features based on business impact.
+
+Requirements:
+- MBA or B.Tech in a relevant field.
+- Strong analytical and communication skills.
+- Familiarity with Agile, Scrum, and product management tools (Jira, Figma, Miro).
+- Basic understanding of SQL and data analysis.
